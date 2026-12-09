@@ -108,6 +108,8 @@ Evidence is in `evidence/`:
 - `05-before-reboot.txt`, `06-reboot.txt`, `07-after-reboot.txt`: reboot test
 - `08-app-after-reboot.png`: the application after the reboot
 - `09-terraform-destroy.txt`: the resources removed
+- `10-ec2-terminated.png`: the ec2 state after destrying it with terraform
+
 
 ## Security notes
 
