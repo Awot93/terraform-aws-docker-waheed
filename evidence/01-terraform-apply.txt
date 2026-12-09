@@ -1,0 +1,10 @@
+Wed Dec  9 22:48:03 UTC 2026
+data.aws_ami.al2023
+aws_instance.web
+aws_key_pair.lab
+aws_security_group.web
+
+app_url = "http://34.229.105.67:80"
+health_url = "http://34.229.105.67:80/health"
+instance_id = "i-0f8e3b183a0da3277"
+public_ip = "34.229.105.67"
